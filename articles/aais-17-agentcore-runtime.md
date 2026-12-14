@@ -1,5 +1,5 @@
 ---
-title: "第17回 OpenAI Agents SDKのAgentをAmazon Bedrock AgentCore Runtimeへ──ECSとは違うAgent専用Runtime"
+title: "第17回 OpenAI Agents SDKのAgentをAmazon Bedrock AgentCore Runtimeへ"
 emoji: "🚀"
 type: "tech"
 topics:
@@ -9,7 +9,6 @@ topics:
   - AWS
   - Python
 published: true
-published_at: "2026-12-15 07:00"
 ---
 
 # はじめに
